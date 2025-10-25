@@ -1,0 +1,125 @@
+Create a mobile-first React web application for TrybeUP habit tracking app with dummy data and frontend-only functionality.
+Project Requirements
+Tech Stack: React with modern hooks, responsive CSS (mobile-first), no backend integration needed
+Design Guidelines:
+
+Purple gradient header (#7C3AED to #A855F7)
+Teal accents (#0891B2)
+Clean, rounded UI elements with shadows
+Tab-based navigation
+Card-based layouts
+Modal overlays for forms
+
+Core Pages & Features
+1. Landing Page
+
+TrybeUP logo (diamond shape with stylized "A" design)
+"Join your Trybe" CTA button → navigates to login
+"Talk Is Cheap, Step Up your game" tagline
+"Now with a neural coach that cares for you" footer message
+
+2. Login/Signup Page
+
+TrybeUP logo at top
+"Continue with Google" button (dummy functionality)
+Email and password input fields
+"Not a member yet? Sign up" link
+Back button and "Log In" button
+
+3. Main App with Tab Navigation
+Three main tabs: My Habits | My Trybe | My Coach
+My Habits Tab
+
+"Create habit" button at top
+List of habit cards showing:
+
+Habit title and description
+Current streak count (large purple circle)
+Goal (e.g., "3 workouts/Weekly")
+Category tag (Physical, Mental, etc.)
+Plus button to add progress
+Red circular indicator on right
+
+
+
+Sample dummy habits:
+
+"Post something you like about yourself once a day" (Mental, Daily)
+"Do more kettle bell exercises" (Physical, 3x/Weekly)
+"Give someone a compliment" (Mental, Daily)
+
+My Trybe Tab
+
+Search bar: "Search your trybe"
+Grid of Trybe cards showing member avatars, member count, comment count, name and description
+Plus button for creating new Trybe
+Sample Trybes: "Super friends Trybe by Richard", "Feel good about yourself", etc.
+
+My Coach Tab
+
+Conversation history list with AI-generated titles
+Each conversation shows: title, date, message count
+Chat interface with message bubbles
+Input field: "Help me with..."
+Sample conversation: "I'm struggling with the kettle bell exercises. I can do the 30 mins but I'm having a hard time finding slots 3 times a week to do it"
+
+Required Modals/Popups
+Add Progress Modal
+
+"Today you did 0 [habit unit]"
+Number input: "(ex: 10) type your progress here"
+Text area: "Note for yourself - Write something about your experience"
+Save button
+
+Habit Creation/Update Modal
+
+Habit type selection (Physical, Mental, Nutrition, Productivity, Other)
+Habit title and description fields
+Target number and unit inputs
+Frequency selection (Daily, Weekly, Monthly)
+Save button with checkmark
+
+Streak Calendar Modal
+
+Monthly calendar view with color coding:
+
+Green: fully achieved habit
+Yellow: partially achieved
+Red: missed habit
+Current day highlighted
+
+
+Year/month selector dropdown
+
+Trybe Creation Modal
+
+Public/Private toggle (show "Private Trybes under development" message)
+Avatar selection grid
+Trybe name input
+Description text area
+"Next" button
+
+Implementation Instructions
+
+Start with basic project structure: Create main App component with tab navigation
+Build components incrementally: Begin with My Habits tab, then expand to other tabs
+Use React hooks: useState for form data, tab switching, modal visibility
+Implement responsive design: Mobile-first approach, test on narrow screens
+Add dummy data: Create realistic sample habits, trybes, and conversations
+Focus on UI/UX: Smooth transitions, proper button states, loading indicators
+
+Dummy Data Examples
+javascriptconst sampleHabits = [
+  {
+    id: 1,
+    title: "Post something you like about yourself once a day",
+    description: "Say something different every day", 
+    category: "Mental",
+    target: 1,
+    unit: "compliment",
+    frequency: "Daily",
+    streak: 0
+  }
+  // ... more habits
+];
+Output: Fully functional React app with navigation, modals, forms, and realistic dummy data. Ensure all interactive elements work (buttons, tabs, modals) even without backend connectivity.
